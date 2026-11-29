@@ -6,8 +6,10 @@ Upload any SEBI-filed Draft Red Herring Prospectus (DRHP) PDF and get a professi
 
 ![Python](https://img.shields.io/badge/Python-3.11+-blue?logo=python)
 ![Gemini](https://img.shields.io/badge/Gemini_AI-Powered-green?logo=google)
-![Streamlit](https://img.shields.io/badge/Streamlit-App-red?logo=streamlit)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit_App-FF4B4B?logo=streamlit)](https://drhp-analysis-investor-deck-agent.streamlit.app/)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
+
+🔗 **Live Interactive Web App:** [https://drhp-analysis-investor-deck-agent.streamlit.app/](https://drhp-analysis-investor-deck-agent.streamlit.app/)
 
 ---
 
